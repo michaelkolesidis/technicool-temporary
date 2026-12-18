@@ -1,0 +1,421 @@
+<!doctype html>
+<html lang="el">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <meta name="theme-color" content="#f7f8fa" />
+    <meta
+      name="description"
+      content="Τραπεζικοί λογαριασμοί της ΤΕΧΝΙΚΟΥΛ Ο.Ε. για πληρωμές και καταθέσεις."
+    />
+    <title>Τραπεζικοί Λογαριασμοί | TECHNICOOL</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700;800&display=swap"
+      rel="stylesheet"
+    />
+    <style>
+      :root {
+        color-scheme: light;
+        --ink: #000000;
+        --muted: #697386;
+        --line: #e7eaf0;
+        --accent: black;
+        --surface: #fff;
+      }
+      * {
+        box-sizing: border-box;
+      }
+      body {
+        margin: 0;
+
+        color: var(--ink);
+        font-family: Inter, Arial, sans-serif;
+        -webkit-font-smoothing: antialiased;
+      }
+      a {
+        color: inherit;
+      }
+      .topbar {
+        height: 82px;
+        display: flex;
+        align-items: center;
+        padding: 0 max(24px, calc((100% - 1080px) / 2));
+      }
+      .brand {
+        display: inline-flex;
+        align-items: center;
+        text-decoration: none;
+      }
+      .brand img {
+        margin-top: 20px;
+        display: block;
+        width: 176px;
+        height: auto;
+      }
+      main {
+        width: min(100% - 40px, 900px);
+        margin: 64px auto 80px;
+      }
+      .intro {
+        margin-bottom: 34px;
+      }
+      .eyebrow {
+        margin: 0 0 10px;
+        color: var(--muted);
+        font-size: 0.75rem;
+        font-weight: 700;
+        letter-spacing: 0.14em;
+        text-transform: uppercase;
+      }
+      h1 {
+        margin: 0;
+        font-size: clamp(2rem, 5vw, 2.8rem);
+        line-height: 1.12;
+        letter-spacing: -0.055em;
+      }
+      .lead {
+        max-width: 620px;
+        margin: 14px 0 0;
+        color: var(--muted);
+        font-size: 1rem;
+        line-height: 1.7;
+      }
+      .bank-list {
+        display: grid;
+        gap: 14px;
+      }
+      .bank {
+        display: grid;
+        grid-template-columns: 190px minmax(0, 1fr);
+        align-items: center;
+        gap: 28px;
+        padding: 25px 28px;
+        background: var(--surface);
+      }
+      .bank-logo-wrap {
+        display: flex;
+        align-items: center;
+        justify-content: flex-start;
+        min-height: 54px;
+      }
+      .bank-logo {
+        display: block;
+        max-width: 165px;
+        max-height: 48px;
+        width: auto;
+        height: auto;
+        object-fit: contain;
+      }
+      .bank-info {
+        min-width: 0;
+        display: grid;
+        gap: 13px;
+      }
+      .field {
+        display: flex;
+        align-items: center;
+        justify-content: space-between;
+        gap: 16px;
+        min-width: 0;
+      }
+      .field-main {
+        min-width: 0;
+      }
+      .field-label {
+        display: block;
+        margin-bottom: 4px;
+        color: var(--muted);
+        font-size: 0.68rem;
+        font-weight: 700;
+        letter-spacing: 0.09em;
+        text-transform: uppercase;
+      }
+      .field-value {
+        display: block;
+        overflow-wrap: anywhere;
+        font-size: 0.98rem;
+        font-weight: 600;
+        letter-spacing: 0.015em;
+        font-variant-numeric: tabular-nums;
+      }
+      .copy {
+        flex: none;
+
+        background: #fff;
+        color: black;
+        padding: 8px 11px;
+        font:
+          600 0.75rem Inter,
+          Arial,
+          sans-serif;
+        cursor: pointer;
+        border: 1px solid black;
+        transition: background 0.18s;
+      }
+      .copy:hover {
+        background: black;
+        color: white;
+      }
+      .notice {
+        margin-top: 28px;
+        padding: 25px 28px;
+        /* background: #eef1f7; */
+      }
+      .notice h2 {
+        margin: 0 0 13px;
+        font-size: 1rem;
+        letter-spacing: -0.02em;
+      }
+      .notice p {
+        margin: 8px 0;
+        color: black;
+        font-size: 0.9rem;
+        line-height: 1.7;
+      }
+      .notice strong {
+        color: var(--ink);
+      }
+      footer {
+        padding: 24px 20px;
+        color: #8790a0;
+        text-align: center;
+        font-size: 0.75rem;
+      }
+      @media (max-width: 640px) {
+        .topbar {
+          height: 70px;
+          padding: 0 20px;
+        }
+        .brand img {
+          width: 150px;
+        }
+        main {
+          width: calc(100% - 32px);
+          margin: 42px auto 56px;
+        }
+        .intro {
+          margin-bottom: 24px;
+        }
+        .bank {
+          grid-template-columns: 1fr;
+          gap: 17px;
+          padding: 21px 19px;
+        }
+        .bank-logo-wrap {
+          min-height: 38px;
+        }
+        .bank-logo {
+          max-width: 150px;
+          max-height: 40px;
+        }
+        .field-value {
+          font-size: 0.88rem;
+        }
+        .notice {
+          padding: 21px 19px;
+        }
+      }
+    </style>
+  </head>
+  <body>
+    <header class="topbar">
+      <a class="brand" href="/" aria-label="TECHNICOOL – Αρχική σελίδα">
+        <img src="/technicool-logo.svg" alt="TECHNICOOL" />
+      </a>
+    </header>
+
+    <main>
+      <section class="intro">
+        <h1>Τραπεζικοί λογαριασμοί</h1>
+        <p class="lead">
+          Μπορείτε να πραγματοποιήσετε την πληρωμή σας σε έναν από τους παρακάτω
+          τραπεζικούς λογαριασμούς.
+        </p>
+      </section>
+
+      <section class="bank-list" aria-label="Τραπεζικοί λογαριασμοί TECHNICOOL">
+        <article class="bank">
+          <div class="bank-logo-wrap">
+            <img
+              class="bank-logo"
+              src="alphabank.svg"
+              alt="Alpha Bank"
+              loading="lazy"
+            />
+          </div>
+          <div class="bank-info">
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">Αριθμός λογαριασμού</span
+                ><span class="field-value">479002320000170</span>
+              </div>
+              <button class="copy" type="button" data-copy="479002320000170">
+                Αντιγραφή
+              </button>
+            </div>
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">IBAN</span
+                ><span class="field-value">GR0701404790479002320000170</span>
+              </div>
+              <button
+                class="copy"
+                type="button"
+                data-copy="GR0701404790479002320000170"
+              >
+                Αντιγραφή
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bank">
+          <div class="bank-logo-wrap">
+            <img
+              class="bank-logo"
+              src="eurobank.svg"
+              alt="Eurobank"
+              loading="lazy"
+            />
+          </div>
+          <div class="bank-info">
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">Αριθμός λογαριασμού</span
+                ><span class="field-value">00260149050200051843</span>
+              </div>
+              <button
+                class="copy"
+                type="button"
+                data-copy="00260149050200051843"
+              >
+                Αντιγραφή
+              </button>
+            </div>
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">IBAN</span
+                ><span class="field-value">GR1602601490000050200051843</span>
+              </div>
+              <button
+                class="copy"
+                type="button"
+                data-copy="GR1602601490000050200051843"
+              >
+                Αντιγραφή
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bank">
+          <div class="bank-logo-wrap">
+            <img
+              class="bank-logo"
+              src="nbg.svg"
+              alt="Εθνική Τράπεζα"
+              loading="lazy"
+            />
+          </div>
+          <div class="bank-info">
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">Αριθμός λογαριασμού</span
+                ><span class="field-value">894/470026-04</span>
+              </div>
+              <button class="copy" type="button" data-copy="894/470026-04">
+                Αντιγραφή
+              </button>
+            </div>
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">IBAN</span
+                ><span class="field-value">GR2301108940000089447002604</span>
+              </div>
+              <button
+                class="copy"
+                type="button"
+                data-copy="GR2301108940000089447002604"
+              >
+                Αντιγραφή
+              </button>
+            </div>
+          </div>
+        </article>
+
+        <article class="bank">
+          <div class="bank-logo-wrap">
+            <img
+              class="bank-logo"
+              src="piraeus.svg"
+              alt="Τράπεζα Πειραιώς"
+              loading="lazy"
+            />
+          </div>
+          <div class="bank-info">
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">Αριθμός λογαριασμού</span
+                ><span class="field-value">6712-113146-976</span>
+              </div>
+              <button class="copy" type="button" data-copy="6712-113146-976">
+                Αντιγραφή
+              </button>
+            </div>
+            <div class="field">
+              <div class="field-main">
+                <span class="field-label">IBAN</span
+                ><span class="field-value">GR1101717120006712113146976</span>
+              </div>
+              <button
+                class="copy"
+                type="button"
+                data-copy="GR1101717120006712113146976"
+              >
+                Αντιγραφή
+              </button>
+            </div>
+          </div>
+        </article>
+      </section>
+
+      <aside class="notice">
+        <h2>Σημαντικές πληροφορίες για την κατάθεση</h2>
+        <p>
+          <strong>Δικαιούχος:</strong> ΤΕΧΝΙΚΟΥΛ ΒΙΟΤΕΧΝΙΑ ΚΑΙ ΕΜΠΟΡΙΑ ΣΥΣΚΕΥΩΝ
+          ΚΛΙΜΑΤΙΣΜΟΥ ΚΑΙ ΗΛΕΚΤΡΟΜΗΧΑΝΟΛΟΓΙΚΑ ΤΕΧΝΙΚΑ ΕΡΓΑ ΟΜΟΡΡΥΘΜΗ ΕΤΑΙΡΕΙΑ
+        </p>
+        <p>
+          <strong>Αιτιολογία κατάθεσης:</strong> Παρακαλούμε να αναγράφετε την
+          επωνυμία σας και, εφόσον υπάρχει, τον αριθμό παραγγελίας ή
+          παραστατικού, ώστε να είναι δυνατή η ταυτοποίηση της πληρωμής.
+        </p>
+        <p>
+          <strong>Έξοδα μεταφοράς:</strong> Τυχόν έξοδα ή προμήθειες που χρεώνει
+          η τράπεζα του καταθέτη για τη μεταφορά από άλλη τράπεζα επιβαρύνουν
+          τον καταθέτη (αγοραστή). Παρακαλούμε να επιλέγετε τον κατάλληλο τρόπο
+          χρέωσης, ώστε να καταβληθεί ολόκληρο το οφειλόμενο ποσό.
+        </p>
+      </aside>
+    </main>
+    <script>
+      document.querySelectorAll('[data-copy]').forEach((button) => {
+        button.addEventListener('click', async () => {
+          const value = button.dataset.copy;
+          try {
+            await navigator.clipboard.writeText(value);
+            const original = button.textContent;
+            button.textContent = 'Αντιγράφηκε';
+            setTimeout(() => {
+              button.textContent = original;
+            }, 1400);
+          } catch {
+            button.textContent = 'Δεν έγινε αντιγραφή';
+          }
+        });
+      });
+    </script>
+  </body>
+</html>
